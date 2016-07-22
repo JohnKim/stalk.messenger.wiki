@@ -7,3 +7,6 @@ $ rnpm link
 ### 필요한 모듈 설치
 $ npm install --save moment parse react-redux redux redux-logger redux-persist redux-thunk
 
+
+### 참조 사이트
+https://design.google.com/icons/
