@@ -9,3 +9,9 @@ https://design.google.com/icons/
 * 375 x 667
 * 750 x 1334
 * 1125 x 2001
+
+***
+
+## for inspiration
+https://medium.muz.li/chat-messaging-ui-inspiration-a42201e33fba#.gijhugv2a
+https://www.behance.net/gallery/25685965/Feely-Chat-App
